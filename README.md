@@ -17,8 +17,7 @@
 I'm a **final-year Software Engineering student at MUET Jamshoro** with a deep focus on applied AI — building real products that solve real problems, especially in South Asian and Islamic contexts.
 
 Currently interning at two places simultaneously:
-- 🏢 **Software House @ Dilkusha Tower, Karachi** — working on full-stack AI systems
-- 💼 **GeeksofKolachi** — paid internship building an Automated CV Ranking System
+- 💼 **GeeksofKolachi** — internship as full-stack AI developer
 
 I don't just build demos. I build things people actually use.
 
@@ -30,7 +29,6 @@ I don't just build demos. I build things people actually use.
 |---|---|---|
 | 🚗 **DTCC** | Closed-community carpooling platform for Dilkusha Tower employees — full-stack with real-time chat, booking state machine, and ECP system | React · FastAPI · PostgreSQL · Socket.IO · Redis |
 | 📖 **Hafiz App** | Quranic recitation tracker using Web Speech API with Arabic phonetic matching, Muqatta'at expansion, and ayah-level progress tracking | React 19 · TypeScript · Vite · Web Speech API |
-| 🕌 **AI Quran Web App** | AI-assisted Quran web application integrating OpenAI Whisper for Arabic speech recognition with recitation feedback | FastAPI · OpenAI Whisper · React |
 | 🌐 **Tarjim** | Real-time Arabic → English voice translation using Deepgram Voice Agent API with AudioWorklet-based audio pipeline | FastAPI · Deepgram · WebSocket · Vanilla JS |
 | 🤟 **VoiceMate / PSL** | Pakistan Sign Language recognition system for a second-screen video call companion — MediaPipe + MLP + LSTM pipeline | Python · MediaPipe · FastAPI · Flutter |
 
