@@ -14,9 +14,8 @@
 
 ## 👋 About Me
 
-I'm a **final-year Software Engineering student at MUET Jamshoro** with a deep focus on applied AI — building real products that solve real problems, especially in South Asian and Islamic contexts.
-
-Currently interning at two places simultaneously:
+I'm a **final-year Software Engineering student at MUET Jamshoro** with a deep focus on applied AI — building real products that solve real problems by integrating AI.
+Currently interning at:
 - 💼 **GeeksofKolachi** — internship as full-stack AI developer
 
 I don't just build demos. I build things people actually use.
@@ -109,16 +108,6 @@ A client-side Quranic recitation tracker powered by the Web Speech API. Handles 
 **Stack:** React 19 · TypeScript · Vite 7 · Web Speech API
 
 </td>
-</tr>
-<tr>
-<td width="50%">
-
-### 🕌 AI Quran Web App
-An AI-assisted Quran application integrating OpenAI Whisper for Arabic speech recognition with recitation comparison and feedback. Built to help learners improve their Quranic pronunciation through intelligent audio analysis.
-
-**Stack:** FastAPI · OpenAI Whisper · React
-
-</td>
 <td width="50%">
 
 ### 🌐 Tarjim — Voice Translation
@@ -134,7 +123,7 @@ Real-time Arabic → English voice translation using Deepgram's Voice Agent API.
 
 ## 💼 Experience
 
-**🏢 Software Engineering Intern** — *Dilkusha Tower Software House, Karachi*
+**🏢 Full Stack AI Developer Intern** — *Geeks of Kolachi, Karachi*
 `2025 – Present`
 - Building full-stack AI-powered web applications under senior supervision
 - Leading the DTCC carpooling platform from ideation through complete technical design
@@ -173,14 +162,6 @@ Relevant work: NLP & transformer models, real-time systems, applied AI, full-sta
 
 ---
 
-## 🌱 Currently Learning
-
-- 🔊 **On-device Whisper WASM** — bringing Arabic STT fully offline to the browser
-- 🏗️ **System Design** — designing production-grade platforms (DTCC is the testbed)
-- ⚡ **Redis & Socket.IO at scale** — real-time distributed systems patterns
-- 🤖 **Agentic AI workflows** — Cursor, Windsurf, and multi-file agent-driven development
-
----
 
 ## 💬 Let's Connect
 
